@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pocket planet</title>
+<meta name="claude:search" content="A tiny 3D low-poly planet you can hold and shape. You raise land, pour in sea, sow seeds and light fires, then forests, sheep, villages, boats and finally a moon rocket turn up by themselves while a diary records the years. Bright yellow poster look. Similar to a god game or sandbox toy such as Godus, Townscaper or The Sandbox.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" tabindex="0" aria-label="A small planet. Drag to turn it, or pick a tool and press on it. With the keyboard: arrows turn, 1 to 6 pick a tool, space uses it."></canvas>
+<header>
+  <h1>Pocket planet</h1>
+  <p id="census"></p>
+  <ol id="diary" aria-label="Planet diary" aria-live="polite"></ol>
+</header>
+<nav aria-label="Options">
+  <button id="pace" aria-pressed="false">Faster</button>
+  <button id="fresh">New planet</button>
+  <button id="mute">Mute</button>
+</nav>
+<section id="bar">
+  <p id="tip" role="status"></p>
+  <div id="tools" role="group" aria-label="Tools"></div>
+</section>
+<script src="lib/three.min.js"></script>
+<script src="js/models.js"></script>
+<script src="js/planet.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
